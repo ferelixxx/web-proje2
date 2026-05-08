@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | Yazılım Cafe</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Yazılım Cafe Logo">
+                <span>Yazılım Cafe</span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="menu.html">Menü</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger">&#9776;</div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Bize Ulaşın (Ping Atın)</h2>
+            <p style="text-align: center; margin-bottom: 30px;">Sorularınız veya rezervasyon talepleriniz için formu doldurabilirsiniz.</p>
+
+            <div class="contact-container">
+                <!-- Hocanın istediği Form yapısı -->
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="ad">Adınız:</label>
+                        <input type="text" id="ad" name="ad" required placeholder="Örn: Ahmet">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="soyad">Soyadınız:</label>
+                        <input type="text" id="soyad" name="soyad" required placeholder="Örn: Yılmaz">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-posta Adresiniz:</label>
+                        <input type="email" id="email" name="email" required placeholder="ornek@mail.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="konu">Konu:</label>
+                        <input type="text" id="konu" name="konu" required placeholder="Mesajınızın başlığı">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mesaj">Mesajınız:</label>
+                        <textarea id="mesaj" name="mesaj" rows="5" required placeholder="Buraya yazın..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Gönder (Post)</button>
+                </form>
+            </div>
+
+            <!-- Adres Bilgisi -->
+            <div style="margin-top: 40px; text-align: center; border-top: 1px solid #333; padding-top: 20px;">
+                <h3>Konum Bilgisi</h3>
+                <p>Üniversite Mahallesi, Atatürk Üniversitesi Kampüsü, 25070 Yakutiye/Erzurum</p>
+                <p>Tel: +90 442 000 00 00 | E-posta: info@yazilimcafe.com</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Yazılım Cafe - Atatürk Üniversitesi Yazılım Mühendisliği Ödevi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

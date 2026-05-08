@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri | Yazılım Cafe</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="images/logo.png" alt="Yazılım Cafe Logo">
+                <span>Yazılım Cafe</span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Ana Sayfa</a></li>
+                <li><a href="menu.html">Menü</a></li>
+                <li><a href="galeri.html">Galeri</a></li>
+                <li><a href="iletisim.html">İletişim</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger">&#9776;</div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Kafemizden Kareler</h2>
+            <p style="text-align: center; margin-bottom: 30px;">Yazılımcılar için tasarlanmış ergonomik ve şık ortamımız.</p>
+            
+            <!-- CSS Grid ile oluşturulmuş Galeri -->
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/hero.png" alt="Cafe İç Mekan">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/about.png" alt="Çalışma Köşesi">
+                </div>
+                <!-- Ödev olduğu için aynı resimleri farklı alt yazılarla çoğaltabiliriz veya placeholder kullanabiliriz -->
+                <div class="gallery-item">
+                    <img src="images/hero.png" alt="Sessiz Alan">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/about.png" alt="Toplantı Odası">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/hero.png" alt="Sunum Alanı">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/about.png" alt="Dinlenme Köşesi">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Yazılım Cafe - Atatürk Üniversitesi Yazılım Mühendisliği Ödevi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

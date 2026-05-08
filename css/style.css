@@ -1,0 +1,249 @@
+/* 
+   Yazılım Cafe - Stil Dosyası
+   Öğrenci: Atatürk Üniversitesi Yazılım Mühendisliği 1. Sınıf
+   Bu dosya tüm sayfa tasarımlarını ve responsive ayarları içerir.
+*/
+
+:root {
+    --bg-color: #1e1e1e; /* VS Code Arka Plan Rengi */
+    --text-color: #d4d4d4; /* Genel Metin Rengi */
+    --accent-color: #00ff00; /* Neon Yeşil - Terminal Hissiyatı */
+    --secondary-color: #007acc; /* VS Code Mavisi */
+    --darker-bg: #121212;
+    --card-bg: #252526;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header ve Navigasyon - Flexbox kullanıldı */
+header {
+    background-color: var(--darker-bg);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 2px solid var(--accent-color);
+}
+
+.logo a {
+    color: var(--accent-color);
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 40px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease; /* Basit geçiş efekti */
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* Mobil Hamburger Menü */
+.hamburger {
+    display: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: var(--accent-color);
+}
+
+/* Ana İçerik Alanı */
+main {
+    min-height: 80vh;
+}
+
+/* Hero Bölümü */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../images/hero.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: var(--accent-color);
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    max-width: 600px;
+}
+
+/* Sayfa Bölümleri */
+section {
+    padding: 4rem 5%;
+}
+
+h2 {
+    color: var(--secondary-color);
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Tablo Tasarımı (menu.html için) */
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2rem;
+    background-color: var(--card-bg);
+}
+
+.menu-table th, .menu-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #333;
+}
+
+.menu-table th {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.menu-table tr:hover {
+    background-color: #2d2d2d;
+}
+
+/* Galeri Tasarımı - CSS Grid kullanıldı */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.1); /* Hover efekti */
+}
+
+/* İletişim Formu */
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--accent-color);
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    background-color: #1e1e1e;
+    border: 1px solid #444;
+    color: white;
+    border-radius: 4px;
+}
+
+.btn-submit {
+    background-color: var(--accent-color);
+    color: black;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.btn-submit:hover {
+    background-color: #00cc00;
+}
+
+/* Footer */
+footer {
+    background-color: var(--darker-bg);
+    color: #888;
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid #333;
+}
+
+/* Responsive Tasarım - Medya Sorguları */
+@media (max-width: 768px) {
+    .hamburger {
+        display: block; /* Mobilde hamburgeri göster */
+    }
+
+    nav ul {
+        display: none; /* Mobilde menüyü gizle (JS ile açılacak) */
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background-color: var(--darker-bg);
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+        border-bottom: 2px solid var(--accent-color);
+    }
+
+    nav ul.active {
+        display: flex; /* JS ile eklenecek class */
+    }
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
